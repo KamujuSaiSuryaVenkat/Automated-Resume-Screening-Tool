@@ -1,0 +1,48 @@
+JOB DESCRIPTION: Data Scientist
+
+Position: Data Scientist / Machine Learning Engineer
+Experience Required: 3+ years
+Location: On-site
+
+About the Role:
+Join our analytics team to build machine learning models and drive data-driven insights for our products and business decisions.
+
+Key Responsibilities:
+- Develop and deploy machine learning models
+- Perform exploratory data analysis
+- Build data pipelines and ETL processes
+- Collaborate with product and engineering teams
+- Optimize model performance and accuracy
+
+Required Skills:
+- Python (Advanced)
+- Machine Learning frameworks (TensorFlow, PyTorch, Scikit-learn)
+- Pandas and NumPy
+- SQL and database queries
+- Statistics and probability
+- Data visualization (Matplotlib, Plotly)
+- Jupyter Notebook
+
+Nice to Have:
+- Deep Learning experience
+- Big data tools (Spark, Hadoop)
+- Cloud platforms (AWS, GCP, Azure)
+- Docker and containerization
+- Apache Airflow or similar orchestration
+- Natural Language Processing
+
+Qualifications:
+- Master's in Data Science, Statistics, or related field
+- 3+ years of machine learning experience
+- Portfolio of ML projects
+- Strong mathematical background
+
+Certifications Preferred:
+- TensorFlow Developer Certificate
+- AWS Machine Learning Specialty
+
+Benefits:
+- Competitive compensation
+- Learning and development budget
+- Flexible work hours
+- Health insurance

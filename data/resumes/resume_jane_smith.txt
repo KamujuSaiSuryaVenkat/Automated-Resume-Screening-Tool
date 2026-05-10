@@ -1,0 +1,56 @@
+Jane Smith
+jane.smith@email.com
+Phone: +1-XXX-XXX-XXXX
+Portfolio: janesmith.dev
+
+PROFESSIONAL SUMMARY
+Data Scientist and Machine Learning Engineer with 4 years of experience in building predictive models and data-driven solutions. Expertise in Python, machine learning frameworks, and big data analytics.
+
+TECHNICAL SKILLS
+Languages: Python, R, SQL, Scala
+ML Frameworks: TensorFlow, PyTorch, Scikit-learn
+Data Tools: Pandas, NumPy, Jupyter, Matplotlib, Plotly
+Databases: PostgreSQL, Cassandra, MongoDB
+Cloud: AWS, Google Cloud Platform, Azure ML
+
+PROFESSIONAL EXPERIENCE
+
+Data Scientist - Analytics Plus (2021-Present)
+- Built machine learning models for customer churn prediction (89% accuracy)
+- Performed exploratory data analysis on 50M+ records using Pandas
+- Created automated data pipelines using Python and Apache Airflow
+- Collaborated with business teams to translate requirements into ML solutions
+
+ML Engineer - DataFlow Solutions (2019-2021)
+- Developed deep learning models using TensorFlow and PyTorch
+- Implemented feature engineering and dimensionality reduction techniques
+- Optimized model performance through hyperparameter tuning
+- Deployed models to production using Docker and Kubernetes
+
+Junior Data Analyst - Finance Tech (2018-2019)
+- Analyzed financial data using Python and SQL
+- Created statistical visualizations using Matplotlib and Seaborn
+- Built dashboards for business intelligence
+
+EDUCATION
+Master of Science in Data Science
+Tech University, 2018
+Bachelor in Statistics
+State University, 2016
+
+CERTIFICATIONS
+- TensorFlow Developer Certificate
+- AWS Machine Learning Specialty
+- Google Cloud Professional Data Engineer
+
+PROJECTS
+Predictive Analytics Engine - Built ML pipeline processing 1M+ daily transactions
+Customer Segmentation - Implemented clustering achieving 34% better targeting
+Fraud Detection System - Deployed real-time detection model in production
+
+PUBLICATIONS
+- Published 2 papers on machine learning in conferences
+- Active contributor to open-source ML projects
+
+LANGUAGES
+English (Native), Python (Expert), SQL (Advanced)

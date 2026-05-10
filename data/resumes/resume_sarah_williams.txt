@@ -1,0 +1,32 @@
+Sarah Williams
+sarah.williams@email.com
+
+PROFESSIONAL SUMMARY
+Business Analyst with 2 years of experience in requirements gathering and process improvement. Basic knowledge of SQL and data analysis.
+
+TECHNICAL SKILLS
+Languages: SQL (Basic)
+Tools: Excel, Power BI, Tableau
+Databases: MySQL (Basic)
+Business Tools: Jira, Confluence
+
+PROFESSIONAL EXPERIENCE
+
+Business Analyst - Consulting Firm (2021-Present)
+- Gathered business requirements and documented specifications
+- Created process flow diagrams
+- Conducted user training sessions
+- Analyzed business metrics using Excel
+
+Junior Analyst - Finance Company (2019-2021)
+- Prepared business reports and presentations
+- Analyzed operational data
+- Supported project implementation
+
+EDUCATION
+Bachelor in Business Administration
+Business School, 2019
+
+PROJECTS
+Process Improvement - Reduced manual work by 30%
+Reporting Dashboard - Created dashboard for KPI tracking

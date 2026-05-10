@@ -1,0 +1,30 @@
+David Lee
+david.lee@email.com
+
+PROFESSIONAL SUMMARY
+Junior Full-Stack Developer with 2 years of experience in building web applications. Skilled in JavaScript, React, and Node.js.
+
+TECHNICAL SKILLS
+Languages: JavaScript, Python (Basic), SQL
+Frontend: React, HTML5, CSS3, Bootstrap
+Backend: Node.js, Express
+Databases: MongoDB
+Tools: Git, Postman
+
+PROFESSIONAL EXPERIENCE
+
+Junior Developer - Tech Startup (2022-Present)
+- Developed React components for e-commerce website
+- Built REST APIs using Express and Node.js
+- Collaborated with team on agile projects
+
+EDUCATION
+Bachelor in Information Technology
+State University, 2022
+
+CERTIFICATIONS
+- React Developer Basics
+
+PROJECTS
+E-commerce Site - Built full-stack e-commerce application
+Task App - Created task management application

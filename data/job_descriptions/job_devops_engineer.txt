@@ -1,0 +1,52 @@
+JOB DESCRIPTION: DevOps Engineer
+
+Position: DevOps / Cloud Infrastructure Engineer
+Experience Required: 4+ years
+Location: Remote / Hybrid
+
+About the Role:
+We are seeking a DevOps Engineer to design, build, and maintain our cloud infrastructure and containerized applications.
+
+Key Responsibilities:
+- Design and manage cloud infrastructure
+- Build and maintain CI/CD pipelines
+- Containerize and orchestrate applications
+- Monitor systems and implement alerting
+- Automate infrastructure provisioning
+- Ensure security and compliance
+
+Required Skills:
+- Docker and containerization
+- Kubernetes orchestration
+- CI/CD tools (Jenkins, GitLab CI, GitHub Actions)
+- AWS or other cloud platforms
+- Infrastructure as Code (Terraform, Ansible)
+- Bash/Shell scripting
+- Linux system administration
+- Monitoring tools (Prometheus, Grafana)
+
+Nice to Have:
+- Python scripting
+- Microservices architecture
+- Service mesh (Istio, Linkerd)
+- Database administration
+- Network and security protocols
+- AWS certifications
+
+Qualifications:
+- Bachelor's degree in Computer Science or IT
+- 4+ years of DevOps or infrastructure experience
+- Strong Linux command-line skills
+- Experience with cloud platforms
+- Problem-solving mindset
+
+Certifications Preferred:
+- AWS Solutions Architect Associate/Professional
+- Certified Kubernetes Administrator (CKA)
+- Docker Certified Associate
+
+Benefits:
+- Remote work opportunity
+- Professional training budget
+- Performance bonuses
+- Health and wellness benefits

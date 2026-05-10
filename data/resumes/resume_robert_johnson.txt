@@ -1,0 +1,49 @@
+Robert Johnson
+robert.johnson@email.com
+Phone: +1-XXX-XXX-XXXX
+
+PROFESSIONAL SUMMARY
+Full-stack web developer with 6 years of experience building responsive web applications. Skilled in React, Angular, Node.js, and modern web technologies.
+
+TECHNICAL SKILLS
+Frontend: React, Angular, Vue, HTML5, CSS3, JavaScript, TypeScript
+Backend: Node.js, Express, Django, REST APIs
+Databases: MySQL, MongoDB, Firebase
+Tools: Git, Jenkins, Docker, Webpack, npm
+Cloud Services: AWS, Heroku
+
+PROFESSIONAL EXPERIENCE
+
+Senior Full-Stack Developer - Web Innovations (2020-Present)
+- Architected and developed full-stack applications using React and Node.js
+- Implemented CI/CD pipelines using Jenkins and GitLab
+- Optimized frontend performance reducing load time by 50%
+- Mentored junior developers on best practices
+
+Web Developer - Digital Agency (2018-2020)
+- Developed responsive websites using React and Bootstrap
+- Built backend APIs using Express and Node.js
+- Implemented real-time features using WebSockets
+- Conducted code reviews and technical documentation
+
+Junior Developer - Startup Lab (2016-2018)
+- Developed web pages using HTML, CSS, and JavaScript
+- Fixed bugs and improved application performance
+- Participated in agile development process
+
+EDUCATION
+Bachelor of Engineering in Computer Science
+Engineering Institute, 2016
+
+CERTIFICATIONS
+- AWS Developer Associate
+- Docker Certified Professional
+- JavaScript Advanced
+
+PROJECTS
+E-Commerce Platform - Full-stack platform with 5000+ daily active users
+Real-Time Chat Application - Built using WebSockets and React
+Project Management Tool - Collaborative tool with team features
+
+SKILLS
+Web Design, API Development, Database Design, Agile Methodology

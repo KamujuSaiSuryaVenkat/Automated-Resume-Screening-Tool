@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Logs
+logs/
+*.log
+debug.log
+
+# Data and output files
+data/resumes/*.pdf
+data/resumes/*.docx
+output/reports/*.csv
+output/reports/*.xlsx
+output/reports/*.json
+output/charts/*.html
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+.env.local
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Project specific
+resume_screening.log
+*.pickle
+*.pkl
+
+FILES_GUIDE.md
+INTERVIEW_GUIDE.md
+PROJECT_PROPOSAL.md
+PROJECT_SUMMARY.md
+SETUP_GUIDE.md

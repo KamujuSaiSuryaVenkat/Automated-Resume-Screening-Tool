@@ -1,0 +1,50 @@
+Alice Brown
+alice.brown@email.com
+Phone: +1-XXX-XXX-XXCK
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 5 years of experience in cloud infrastructure and containerization. Expert in AWS, Docker, Kubernetes, and CI/CD pipelines.
+
+TECHNICAL SKILLS
+Cloud Platforms: AWS, Azure, Google Cloud
+Containerization: Docker, Kubernetes, Docker Compose
+CI/CD: Jenkins, GitLab CI, GitHub Actions
+Infrastructure as Code: Terraform, Ansible
+Monitoring: Prometheus, Grafana, CloudWatch
+Scripting: Bash, Python, PowerShell
+
+PROFESSIONAL EXPERIENCE
+
+DevOps Lead - CloudTech Solutions (2021-Present)
+- Designed and managed Kubernetes clusters for 20+ microservices
+- Implemented infrastructure as code using Terraform
+- Reduced deployment time from hours to minutes using CI/CD automation
+- Led team in implementing monitoring and alerting solutions
+
+DevOps Engineer - Infrastructure Corp (2019-2021)
+- Containerized legacy applications using Docker
+- Set up automated deployment pipelines with Jenkins
+- Managed AWS infrastructure and cost optimization
+- Implemented disaster recovery procedures
+
+Systems Administrator - Tech Solutions (2017-2019)
+- Managed Linux and Windows servers
+- Configured networking and security protocols
+- Implemented backup and recovery solutions
+
+EDUCATION
+Bachelor in Information Technology
+Tech Institute, 2017
+
+CERTIFICATIONS
+- AWS Solutions Architect Professional
+- Certified Kubernetes Administrator (CKA)
+- Docker Certified Associate
+
+PROJECTS
+Kubernetes Migration - Migrated 30+ services to Kubernetes cluster
+CI/CD Pipeline - Built automated pipeline reducing deployment time by 80%
+Infrastructure Automation - Automated 95% of infrastructure provisioning
+
+EXPERTISE
+Infrastructure Design, Automation, Cloud Architecture, Security

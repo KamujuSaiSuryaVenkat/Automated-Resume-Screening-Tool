@@ -1,0 +1,38 @@
+Emily Wilson
+emily.wilson@email.com
+
+PROFESSIONAL SUMMARY
+Experienced Database Administrator and SQL Expert with 7 years managing enterprise databases. Strong background in MySQL, PostgreSQL, and Oracle.
+
+TECHNICAL SKILLS
+Databases: MySQL, PostgreSQL, Oracle, SQL Server
+Languages: SQL, Python, Bash
+Tools: pgAdmin, MySQL Workbench, DBeaver
+Cloud: AWS RDS, Azure Database
+Backup: Percona, RMAN
+
+PROFESSIONAL EXPERIENCE
+
+Senior DBA - Enterprise Solutions (2019-Present)
+- Managed 50+ production databases
+- Optimized database performance improving query time by 60%
+- Implemented backup and disaster recovery
+- Designed database schemas
+
+Database Administrator - Tech Corp (2016-2019)
+- Performed database administration tasks
+- Created SQL procedures and triggers
+- Monitored database health
+
+EDUCATION
+Bachelor in Computer Science
+University, 2016
+
+CERTIFICATIONS
+- MySQL Database Administrator
+- Oracle Database 12c Associate
+- AWS Database Specialty
+
+PROJECTS
+Database Migration - Successfully migrated legacy databases
+Performance Optimization - Improved query performance by 60%

@@ -1,0 +1,36 @@
+Michael Chen
+michael.chen@email.com
+
+PROFESSIONAL SUMMARY
+Software Engineer with 3 years of experience in mobile and backend development. Proficient in Java, Python, and SQL.
+
+TECHNICAL SKILLS
+Languages: Java, Python, SQL
+Mobile: Android Studio
+Backend: Spring Boot, Django
+Databases: MySQL, SQLite
+Version Control: Git
+
+PROFESSIONAL EXPERIENCE
+
+Software Engineer - Mobile Solutions (2021-Present)
+- Developed Android applications using Java and Kotlin
+- Built backend services using Spring Boot
+- Implemented database schemas and queries
+
+Junior Developer - Tech Startup (2019-2021)
+- Developed Java-based backend services
+- Created unit tests and documentation
+- Collaborated with cross-functional teams
+
+EDUCATION
+Bachelor in Computer Engineering
+University, 2019
+
+CERTIFICATIONS
+- Java Developer Certification
+- Python Fundamentals
+
+PROJECTS
+Mobile Banking App - Android app with 50k+ downloads
+Task Manager - Full-stack task management application

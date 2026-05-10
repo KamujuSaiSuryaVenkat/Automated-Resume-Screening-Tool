@@ -1,0 +1,54 @@
+John Doe
+john.doe@email.com
+Phone: +1-XXX-XXX-XXXX
+LinkedIn: linkedin.com/in/johndoe
+
+PROFESSIONAL SUMMARY
+Experienced Python Developer with 5+ years of expertise in building scalable web applications and data analysis solutions. Proficient in Django, Flask, and modern web technologies. Strong background in SQL and NoSQL databases.
+
+TECHNICAL SKILLS
+Programming Languages: Python, JavaScript, SQL, Java
+Web Frameworks: Django, Flask, FastAPI
+Databases: PostgreSQL, MySQL, MongoDB
+Tools & Technologies: Git, Docker, AWS, REST APIs
+Data Science: Pandas, NumPy, Scikit-learn
+
+PROFESSIONAL EXPERIENCE
+
+Senior Python Developer - Tech Corp (2020-Present)
+- Developed and maintained RESTful APIs using Django Rest Framework
+- Optimized database queries resulting in 40% performance improvement
+- Implemented Docker containerization for microservices
+- Led team of 3 developers in agile environment
+
+Python Developer - Web Solutions Inc. (2018-2020)
+- Built full-stack web applications using Django and React
+- Implemented real-time data processing with Pandas and NumPy
+- Designed and optimized PostgreSQL databases
+- Collaborated with cross-functional teams on product features
+
+Junior Developer - StartUp Hub (2017-2018)
+- Developed backend services using Flask
+- Created SQL queries for business analytics
+- Participated in code reviews and testing
+
+EDUCATION
+Bachelor of Technology in Computer Science
+University of Technology, 2017
+CGPA: 3.8/4.0
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect
+- Docker Certified Associate
+- Python Professional Certificate
+
+PROJECTS
+Resume Parser - Built NLP-based resume parser achieving 92% accuracy
+Data Analytics Dashboard - Created interactive dashboards using Plotly
+E-commerce Platform - Developed complete e-commerce system serving 10k+ users
+
+ADDITIONAL SKILLS
+- Problem Solving
+- Team Leadership
+- Agile Methodology
+- Technical Documentation
